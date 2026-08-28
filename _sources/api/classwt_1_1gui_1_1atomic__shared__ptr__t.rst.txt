@@ -1,0 +1,17 @@
+.. _exhale_class_classwt_1_1gui_1_1atomic__shared__ptr__t:
+
+Template Class atomic_shared_ptr_t
+==================================
+
+- Defined in :ref:`file__home_runner_work_wave_tracer_wave_tracer_include_wt_util_gui_impl_impl.hpp`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: wt::gui::atomic_shared_ptr_t
+   :project: wave_tracer
+   :members:
+   :protected-members:
+   :undoc-members:
